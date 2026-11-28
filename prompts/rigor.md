@@ -1,0 +1,1 @@
+Look at {{PR_URL}} enough to judge how much rigor its review deserves. Answer with normal or high on the first line and one sentence on why on the second. A normal review runs on gpt-6.2-sol at xhigh effort, a high one on gpt-6.2-astra at ultra. Don't review it.
