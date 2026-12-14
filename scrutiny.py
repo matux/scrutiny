@@ -47,7 +47,7 @@ SEARCH = os.environ.get("SCRUTINY_SEARCH", "is:pr is:open archived:false user-re
 # The model and effort a review thread runs at, per rigor. A quick check at
 # low effort (prompts/rigor.md) picks one for each PR. gpt-6-luna didn't find the
 # GitHub connector, so it couldn't read the PR.
-RIGOR = {"normal": ("gpt-6.2-sol", "xhigh"), "high": ("gpt-6.2-astra", "ultra")}
+RIGOR = {"normal": ("gpt-6.2-sol", "xhigh"), "high": ("gpt-6.3-astra", "ultra")}
 CHECK = ("gpt-6.2-sol", "low")
 SLACK_TOKEN = os.environ.get("SLACK_SCRUTINY_BOT_TOKEN")  # unset: no DM
 SLACK_CHANNEL = os.environ.get("SLACK_CHANNEL")  # your Slack member ID: who the bot DMs
