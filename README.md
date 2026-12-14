@@ -15,7 +15,7 @@ It runs on your machine, as you: your `gh` login and your Codex account. Nothing
 
 - Python 3. scrutiny uses the standard library only.
 - [`gh`](https://cli.github.com), signed in. scrutiny and its reviewers read GitHub with it.
-- [`codex`](https://github.com/openai/codex), signed in with ChatGPT.
+- [`codex`](https://github.com/openai/codex) 0.177 or later, the first that offers `gpt-6.3-astra`, signed in with ChatGPT.
 - The ChatGPT desktop app, to read and continue the review threads.
 
 It is built and used on a Mac. Other setups are untested.
